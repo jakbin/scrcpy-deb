@@ -2,7 +2,6 @@
 
 VERSION="5.2"
 
-
 wget https://github.com/Genymobile/scrcpy/archive/refs/tags/v${VERSION}.tar.gz
 tar -xzf v${VERSION}.tar.gz
 cd scrcpy-${VERSION}
