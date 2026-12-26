@@ -1,6 +1,6 @@
 #!/bin/bash
 
-VERSION="5.0.1"
+VERSION="5.2"
 
 
 wget https://github.com/Genymobile/scrcpy/archive/refs/tags/v${VERSION}.tar.gz
